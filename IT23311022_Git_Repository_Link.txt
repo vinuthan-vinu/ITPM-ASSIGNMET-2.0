@@ -2,4 +2,4 @@ IT3040 – ITPM Semester 1 - Assignment 1
 Registration Number: IT23311022
 
 Git Repository Link: 
-[Insert your public GitHub repository link here]
+https://github.com/vinuthan-vinu/ITPM-ASSIGNMET-2.0.git
